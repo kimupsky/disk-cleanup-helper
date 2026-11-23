@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko" translate="no" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="color-scheme" content="light dark">
+<title>디스크 정리 도우미</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="appbar">
+  <button id="back" class="iconbtn hidden" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="titles"><h1 id="title">디스크 정리 도우미</h1><p id="subtitle"></p></div>
+  <div id="barTools" class="bartools"></div>
+</header>
+<main id="page"></main>
+<div id="actionbar" class="actionbar hidden"></div>
+<nav class="tabbar" id="tabbar"></nav>
+<div id="sheet" class="sheet-bg hidden"><div class="sheet"><div class="handle"></div><div id="sheetBox" class="sheet-body"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
